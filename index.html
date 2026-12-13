@@ -1,0 +1,80 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Morning Fold is a sample neighbourhood bakery website.">
+  <title>Morning Fold Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="wordmark" href="#home">Morning Fold</a>
+      <div class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#visit">Hours</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Neighbourhood bakery</p>
+        <h1 id="hero-title">Good mornings<br>start here.</h1>
+        <p>Slow-fermented sourdough, flaky pastries, and a fresh pot of coffee. Come by for breakfast or take a loaf home.</p>
+        <a class="button" href="#menu">See the menu</a>
+      </div>
+
+      <!-- Keep bakery.webp in the same folder as index.html. -->
+      <img
+        class="hero-image"
+        src="bakery.webp"
+        width="960"
+        height="720"
+        alt="A golden butter croissant beside a sourdough loaf on a bakery table"
+      >
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <h2 id="menu-title">On the counter</h2>
+        <div class="menu-grid">
+          <article>
+            <h3>Butter Croissant</h3>
+            <p>Golden, flaky layers with a soft centre.</p>
+          </article>
+          <article>
+            <h3>Country Sourdough</h3>
+            <p>A crackly crust and a gently tangy crumb.</p>
+          </article>
+          <article>
+            <h3>Cinnamon Bun</h3>
+            <p>A soft swirl of cinnamon and brown sugar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap visit" id="visit" aria-labelledby="visit-title">
+      <h2 id="visit-title">Opening hours</h2>
+      <dl class="hours">
+        <div><dt>Tuesday–Friday</dt><dd>7 am–3 pm</dd></div>
+        <div><dt>Saturday–Sunday</dt><dd>8 am–2 pm</dd></div>
+        <div><dt>Monday</dt><dd>Closed</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-content">
+      <a class="wordmark" href="#home">Morning Fold</a>
+      <p>Sample bakery website</p>
+    </div>
+  </footer>
+</body>
+</html>
